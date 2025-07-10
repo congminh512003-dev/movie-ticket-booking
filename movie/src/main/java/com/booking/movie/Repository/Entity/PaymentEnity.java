@@ -1,19 +1,26 @@
 package com.booking.movie.Repository.Entity;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
+import jakarta.persistence.*;
 import lombok.Data;
+import java.time.LocalDateTime;
 
-import java.time.LocalDate;
 @Entity
+@Table(name = "payments")
 @Data
 public class PaymentEnity {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private int id;
 
-    private String payment_method;
-    private LocalDate payment_time;
+    @Column(name = "booking_id")
+    private int bookingId;
+
+    @Column(name = "amount")
+    private Double amount;
+
+    @Column(name = "payment_method")
+    private String paymentMethod;
+
+    @Column(name = "payment_time")
+    private LocalDateTime paymentTime;
 }

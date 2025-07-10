@@ -7,6 +7,13 @@ import java.time.LocalDateTime;
 public class BookingDTO {
     private int id;
     private String seat_number;
-    private String rating;
     private LocalDateTime booking_time;
+    private int movie_id;
+    private Double amount;
+    private String payment_method;
+    private int rating;
+    private int room_id;
+    private Double voucherDiscount;
+    private Double finalAmount;
+    private int schedule_id;
 }

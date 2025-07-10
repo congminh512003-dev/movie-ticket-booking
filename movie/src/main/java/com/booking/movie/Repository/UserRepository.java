@@ -12,4 +12,4 @@ public interface UserRepository extends JpaRepository<UserEnity, Integer> {
     boolean existsByEmail(String email);
     Optional<UserEnity> findByUsername(String username);
     boolean existsByUsername(String username);
-} 
+}

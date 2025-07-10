@@ -28,7 +28,7 @@ public class MovieService {
             dto.setId(entity.getId());
             dto.setTitle(entity.getTitle());
             dto.setDescription(entity.getDescription());
-            dto.setPoster_url(entity.getPoster_url());
+            dto.setPoster_url(entity.getPosterUrl());
             dto.setRelease_date(entity.getReleaseDate());
             dto.setGenre(entity.getGenre());
             dto.setDirector(entity.getDirector());
@@ -49,7 +49,7 @@ public class MovieService {
             dto.setId(e.getId());
             dto.setTitle(e.getTitle());
             dto.setDescription(e.getDescription());
-            dto.setPoster_url(e.getPoster_url());
+            dto.setPoster_url(e.getPosterUrl());
             dto.setRelease_date(e.getReleaseDate());
             dto.setGenre(e.getGenre());
             dto.setDirector(e.getDirector());
@@ -82,7 +82,7 @@ public class MovieService {
         entity.setId(dto.getId());
         entity.setTitle(dto.getTitle());
         entity.setDescription(dto.getDescription());
-        entity.setPoster_url(dto.getPoster_url());
+        entity.setPosterUrl(dto.getPoster_url());
         entity.setReleaseDate(dto.getRelease_date());
         entity.setGenre(dto.getGenre());
         entity.setDirector(dto.getDirector());
@@ -92,7 +92,7 @@ public class MovieService {
         result.setId(saved.getId());
         result.setTitle(saved.getTitle());
         result.setDescription(saved.getDescription());
-        result.setPoster_url(saved.getPoster_url());
+        result.setPoster_url(saved.getPosterUrl());
         result.setRelease_date(saved.getReleaseDate());
         result.setGenre(saved.getGenre());
         result.setDirector(saved.getDirector());
@@ -109,7 +109,7 @@ public class MovieService {
             MovieEntity entity = opt.get();
             entity.setTitle(dto.getTitle());
             entity.setDescription(dto.getDescription());
-            entity.setPoster_url(dto.getPoster_url());
+            entity.setPosterUrl(dto.getPoster_url());
             entity.setReleaseDate(dto.getRelease_date());
             entity.setGenre(dto.getGenre());
             entity.setDirector(dto.getDirector());
@@ -119,7 +119,7 @@ public class MovieService {
             result.setId(saved.getId());
             result.setTitle(saved.getTitle());
             result.setDescription(saved.getDescription());
-            result.setPoster_url(saved.getPoster_url());
+            result.setPoster_url(saved.getPosterUrl());
             result.setRelease_date(saved.getReleaseDate());
             result.setGenre(saved.getGenre());
             result.setDirector(saved.getDirector());
